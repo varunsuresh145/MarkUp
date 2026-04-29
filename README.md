@@ -2,8 +2,6 @@
 
 <div align="center">
 
-<img src="screenshots/logo.png" alt="MARK-UP Logo" width="200"/>
-
 ### A Real-Time Application for Extracting Handwritten Marks from Answer Scripts Using Image Processing and Machine Learning Techniques
 
 <br/>
@@ -13,7 +11,6 @@
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Tesseract](https://img.shields.io/badge/Tesseract-OCR-4285F4?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
 <br/>
 
