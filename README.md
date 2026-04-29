@@ -129,11 +129,7 @@ The pipeline follows a clean modular flow:
 
 ---
 
-**Level 2 — Detailed Module Breakdown**
 
-<img src="screenshots/dfd_level2.png" alt="DFD Level 2" width="600"/>
-
----
 
 ## 📁 Project Structure
 
