@@ -404,8 +404,6 @@ Academic Year: **2025–26**
 
 ---
 
----
-
 <div align="center">
 
 Made with ❤️ by Team MARK-UP | MITS Kochi 🎓
