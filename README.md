@@ -55,7 +55,7 @@ Teachers spend hours manually transferring marks from hundreds of answer sheets 
 
 ### User Interface
 
-<img src="screenshots/ui.png" alt="MARK-UP UI" width="700"/>
+![UI](https://drive.google.com/uc?export=view&id=1xwQPEHKRUehrvc5EziKuKsYXqGR5fLXQ)
 
 > Upload single or multiple answer sheets, click Extract, and download your Excel instantly.
 
@@ -63,7 +63,7 @@ Teachers spend hours manually transferring marks from hundreds of answer sheets 
 
 ### Generated Excel Output
 
-<img src="screenshots/excel.png" alt="Generated Excel Output" width="700"/>
+![Excel](https://drive.google.com/uc?export=view&id=18Z3d68_I-za1q3UYofT8ACx4dKbL1wxf)
 
 > Automatically structured with student name, roll number, marks per question, total, and max marks.
 
@@ -73,7 +73,7 @@ Teachers spend hours manually transferring marks from hundreds of answer sheets 
 
 ### System Architecture
 
-<img src="screenshots/system_architecture.png" alt="System Architecture" width="400"/>
+![System Architecture](https://drive.google.com/uc?export=view&id=10SdF49gpSGzdTCzsafDjA_iseKRchAkS)
 
 The pipeline follows a clean modular flow:
 
@@ -119,13 +119,13 @@ The pipeline follows a clean modular flow:
 
 **Level 0 — High Level Overview**
 
-<img src="screenshots/dfd_level0.png" alt="DFD Level 0" width="400"/>
+![DFD Level 0](https://drive.google.com/uc?export=view&id=1G-ptxbKRatR-xnfuVf_Z7Y4LO_-9pzss)
 
 ---
 
 **Level 1 — Internal Process Flow**
 
-<img src="screenshots/dfd_level1.png" alt="DFD Level 1" width="500"/>
+![DFD Level 1](https://drive.google.com/uc?export=view&id=1-vz2niJK46RlOfUJqoL_Vmc0PTeJIcv2)
 
 ---
 
@@ -219,7 +219,6 @@ python app.py
 
 ### 1. Preprocessing
 
-<img src="screenshots/code_preprocessing.png" alt="Preprocessing Code" width="650"/>
 
 ```python
 def preprocess_image(path):
@@ -239,7 +238,6 @@ def preprocess_image(path):
 
 ### 2. Segmentation
 
-<img src="screenshots/code_segmentation.png" alt="Segmentation Code" width="650"/>
 
 ```python
 def segment_table(thresh):
@@ -259,7 +257,6 @@ def segment_table(thresh):
 
 ### 3. OCR Extraction
 
-<img src="screenshots/code_ocr.png" alt="OCR Code" width="650"/>
 
 ```python
 def extract_text(image):
@@ -272,13 +269,11 @@ def extract_text(image):
 
 ### 4. CNN Model
 
-<img src="screenshots/code_cnn.png" alt="CNN Code" width="650"/>
 
 ---
 
 ### 5. Excel Generation
 
-<img src="screenshots/code_excel.png" alt="Excel Generation Code" width="650"/>
 
 ```python
 def save_to_excel(data):
